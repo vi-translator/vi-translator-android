@@ -32,6 +32,8 @@
     <uses-feature android:name="android.hardware.camera.external" android:required="false" />
     <!-- (a capture card is also looked for as a USB device: phones without USB host still get the app) -->
     <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <!-- (the audio permission, for the capture card's sound, would otherwise hide the app from devices without a microphone) -->
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
 
     <!-- usesCleartextTraffic: the TV page and the TV apps are plain HTTP on the home network -->
     <application
